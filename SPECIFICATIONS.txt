@@ -1,0 +1,11 @@
+Techno_Quantum_Armors - Final Full Build
+- ModId: techno_quantum_armors
+- MK1 durability: Inferium equivalent
+- MK1 defense: Diamond-equivalent
+- MK2 durability: Prudentium equivalent
+- MK2 defense: Netherite-equivalent + Prot II
+- Quantum items: indestructible
+- Quantum Pickaxe: 5x5 normal blocks, 1x1 indestructible blocks
+- Coins: Creative (15 uses), Miner (GUI stub)
+- Miner coin GUI not implemented (stub)
+- JEI integrated as compileOnly/runtimeOnly dependency

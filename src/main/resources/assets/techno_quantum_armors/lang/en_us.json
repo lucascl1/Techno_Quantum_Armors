@@ -1,0 +1,16 @@
+{
+  "item.techno_quantum_armors.coin_creative": "Creative Coin",
+  "item.techno_quantum_armors.coin_miner": "Miner Coin",
+  "item.techno_quantum_armors.quantum_sword": "Quantum Sword",
+  "item.techno_quantum_armors.quantum_pickaxe": "Quantum Pickaxe",
+  "item.techno_quantum_armors.bedrock_fragment": "Bedrock Fragment",
+  "item.techno_quantum_armors.crystal": "Crystal",
+  "item.techno_quantum_armors.idium": "Idium",
+  "item.techno_quantum_armors.ionized_crystal": "Ionized Crystal",
+  "item.techno_quantum_armors.mk1_helmet": "MK1 Helmet",
+  "item.techno_quantum_armors.mk1_leggings": "MK1 Leggings",
+  "item.techno_quantum_armors.mk2_helmet": "MK2 Helmet",
+  "item.techno_quantum_armors.quantum_helmet": "Quantum Helmet",
+  "block.techno_quantum_armors.tech_worktable": "Tech Worktable",
+  "block.techno_quantum_armors.ionized_furnace": "Ionized Furnace"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "techno_quantum_armors:ionized_furnace",
+  "ingredient": {
+    "item": "techno_quantum_armors:crystal"
+  },
+  "result": {
+    "item": "techno_quantum_armors:ionized_crystal",
+    "count": 1
+  },
+  "energy": 5000,
+  "time": 40,
+  "fuel": 1
+}

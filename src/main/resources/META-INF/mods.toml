@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="techno_quantum_armors"
+version="1.0.0"
+displayName="Techno Quantum Armors"
+authors=["You"]
+description='''Techno Quantum Armors - armors, tools, coins, ionized furnace, tech worktable and JEI integration.'''
